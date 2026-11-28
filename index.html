@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Nunito:wght@400;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="shared/salon.css">
 <style>
-:root{--bg:#fff3f1;--pink:#f9c9d6;--pink2:#f08fb0;--lilac:#d9ccf6;--peach:#ffd9c4;--mint:#c9efe0;--plum:#3a2145;--mut:#7a6483;--rose:#e0457b;--line:rgba(58,33,69,.12);
+:root{--bk-win:rgba(255,255,255,.72);--bk-bar:rgba(255,255,255,.6);--bk-side:rgba(249,201,214,.35);--bk-glow:#e0457b;--bk-ok:#2fbf71;--bg:#fff3f1;--pink:#f9c9d6;--pink2:#f08fb0;--lilac:#d9ccf6;--peach:#ffd9c4;--mint:#c9efe0;--plum:#3a2145;--mut:#7a6483;--rose:#e0457b;--line:rgba(58,33,69,.12);
   --bk-ink:var(--plum);--bk-card:#fff;--bk-line:rgba(58,33,69,.16);--bk-on:var(--rose);--bk-on-ink:#fff;--bk-accent:var(--plum);--bk-accent-ink:#fff;--bk-r:22px;--bk-font-h:'Outfit',sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;color:var(--plum);font:400 17px/1.65 Nunito,system-ui,sans-serif;overflow-x:hidden;
@@ -95,7 +95,7 @@ footer{padding:36px 0 56px;text-align:center;color:var(--mut);font-size:13px}
 <header id="hd"><div class="wrap nav">
   <a class="logo" href="#top">lalin<span>.</span></a>
   <nav><a href="#services" data-i18n="nav.svc">Services</a><a href="#book" data-i18n="nav.book">Book</a><a href="#reviews" data-i18n="nav.rev">Reviews</a><a href="#visit" data-i18n="nav.visit">Visit</a></nav>
-  <div class="lang"><button data-lang="en">EN</button><button data-lang="tr">TR</button><button data-lang="ru">RU</button></div>
+  <div class="lang"><button data-lang="tr">TR</button><button data-lang="en">EN</button><button data-lang="ru">RU</button></div>
 </div></header>
 
 <main id="top">
@@ -134,7 +134,7 @@ footer{padding:36px 0 56px;text-align:center;color:var(--mut);font-size:13px}
 
 <section class="book" id="book"><div class="wrap">
   <div class="sh rv"><span class="script" data-i18n="bk.script">your turn</span><h2 data-i18n="bk.h">Choose your <em>specialist</em></h2><p data-i18n="bk.p">Pick who you’d like to see, a day and a free time. The request goes to the salon’s WhatsApp.</p></div>
-  <div class="panel rv"><div id="book-ui"></div></div>
+  <div class="rv"><div id="book-ui"></div></div>
 </div></section>
 
 <section id="reviews"><div class="wrap">
@@ -158,7 +158,7 @@ footer{padding:36px 0 56px;text-align:center;color:var(--mut);font-size:13px}
 <footer><div class="wrap">Demo concept · not the official website of Lalin Cadde Bay &amp; Bayan Güzellik Salonu</div></footer>
 
 <script>
-window.SALON={slug:'lalin-beauty-salon',phone:'905056155331',step:30,
+window.SALON={title:'Lalin',slug:'lalin-beauty-salon',phone:'905056155331',step:30,
  hours:{0:['10:00','19:30'],1:['10:00','19:30'],2:['10:00','19:30'],3:['10:00','19:30'],4:['10:00','19:30'],5:['10:00','19:30'],6:['10:00','19:30']},
  masters:[
   {id:'seyma',name:'Şeyma',role:{en:'Nails · named in the reviews',tr:'Tırnak · yorumlarda adı geçiyor',ru:'Ногти · упоминается в отзывах'},init:'Ş'},
